@@ -1,1 +1,1 @@
-Welcome to the EasyRecyclerView wiki!   踩踩踩踩踩
+Welcome to the EasyRecyclerView wiki!   
